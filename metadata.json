@@ -1,0 +1,6 @@
+{
+  "name": "DingTalk YiDa PM Co-Creation Hub",
+  "description": "An interactive hub for IT Product Managers aligning requirements and generating blueprints on DingTalk YiDa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
